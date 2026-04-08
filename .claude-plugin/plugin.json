@@ -1,0 +1,7 @@
+{
+  "name": "loop-core",
+  "description": "Terminal-local state management for Ralph-style autonomous loops",
+  "author": {
+    "name": "loop-core contributors"
+  }
+}

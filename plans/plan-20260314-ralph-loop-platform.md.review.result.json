@@ -1,0 +1,87 @@
+{
+  "plan_path": "plans/plan-20260314-ralph-loop-platform.md",
+  "status": "BLOCKED",
+  "action_items": [
+    {
+      "id": "RTM-001",
+      "category": "traceability",
+      "priority": "HIGH",
+      "title": "Orphan requirements detected",
+      "description": "1 requirement(s) have no tasks mapped to them",
+      "recommendation": "Add tasks to address orphan requirements or remove from Problem Statement",
+      "details": [
+        "  - REQ-001: Requirement '*Current State**: loop-core provides excellent primitives (TerminalStateManager, plan parser, /loop-core skill) but lacks a unified architecture for long-running autonomous AI development loops.' has no tasks mapped to it"
+      ]
+    },
+    {
+      "id": "RTM-002",
+      "category": "traceability",
+      "priority": "MEDIUM",
+      "title": "Orphan tasks detected",
+      "description": "16 task(s) are not mapped to any requirement",
+      "recommendation": "Map tasks to requirements or remove if not needed",
+      "details": [
+        "  - TASK-001: Task 'Fix CI coverage module mismatch' is not mapped to any requirement",
+        "  - TASK-004: Task 'Normalize `loop_state.json` schema' is not mapped to any requirement",
+        "  - TASK-005: Task 'Add `scripts/loop_policy.py` module' is not mapped to any requirement",
+        "  - TASK-006: Task 'Add `scripts/loop_observability.py` module' is not mapped to any requirement",
+        "  - TASK-007: Task 'Define verification report contract' is not mapped to any requirement",
+        "  - TASK-008: Task 'Refactor `/loop-core` skill to use `loop_policy`' is not mapped to any requirement",
+        "  - TASK-009: Task 'Ensure plan path and metadata written to loop_state' is not mapped to any requirement",
+        "  - TASK-010: Task 'Add per-iteration observability hooks' is not mapped to any requirement",
+        "  - TASK-012: Task 'Add `/ralph-loop` skill/command wrapper' is not mapped to any requirement",
+        "  - TASK-014: Task 'Document worktree + /ralph-loop workflow' is not mapped to any requirement",
+        "  - TASK-015: Task 'Implement initial `prd-verifier` skill behavior' is not mapped to any requirement",
+        "  - TASK-016: Task 'Wire verification into exit policy' is not mapped to any requirement",
+        "  - TASK-017: Task 'Add stale-state and corruption tests' is not mapped to any requirement",
+        "  - TASK-018: Task 'Add feature flag for \"enforced Ralph loop\"' is not mapped to any requirement",
+        "  - TASK-019: Task 'Document rollback procedure' is not mapped to any requirement",
+        "  - TASK-020: Task 'Add acceptance monitoring script' is not mapped to any requirement"
+      ]
+    },
+    {
+      "id": "RTM-003",
+      "category": "traceability",
+      "priority": "HIGH",
+      "title": "Missing acceptance criteria",
+      "description": "20 task(s) have no acceptance criteria defined",
+      "recommendation": "Define acceptance criteria for all tasks",
+      "details": [
+        "  - TASK-001: Task 'Fix CI coverage module mismatch' has no acceptance criteria defined",
+        "  - TASK-002: Task 'Introduce `.claude/loop/config.yaml` schema' has no acceptance criteria defined",
+        "  - TASK-003: Task 'Standardize terminal ID usage' has no acceptance criteria defined",
+        "  - TASK-004: Task 'Normalize `loop_state.json` schema' has no acceptance criteria defined",
+        "  - TASK-005: Task 'Add `scripts/loop_policy.py` module' has no acceptance criteria defined",
+        "  - TASK-006: Task 'Add `scripts/loop_observability.py` module' has no acceptance criteria defined",
+        "  - TASK-007: Task 'Define verification report contract' has no acceptance criteria defined",
+        "  - TASK-008: Task 'Refactor `/loop-core` skill to use `loop_policy`' has no acceptance criteria defined",
+        "  - TASK-009: Task 'Ensure plan path and metadata written to loop_state' has no acceptance criteria defined",
+        "  - TASK-010: Task 'Add per-iteration observability hooks' has no acceptance criteria defined",
+        "  - TASK-011: Task 'Support config changes mid-run' has no acceptance criteria defined",
+        "  - TASK-012: Task 'Add `/ralph-loop` skill/command wrapper' has no acceptance criteria defined",
+        "  - TASK-013: Task 'Optional: per-terminal plan cloning' has no acceptance criteria defined",
+        "  - TASK-014: Task 'Document worktree + /ralph-loop workflow' has no acceptance criteria defined",
+        "  - TASK-015: Task 'Implement initial `prd-verifier` skill behavior' has no acceptance criteria defined",
+        "  - TASK-016: Task 'Wire verification into exit policy' has no acceptance criteria defined",
+        "  - TASK-017: Task 'Add stale-state and corruption tests' has no acceptance criteria defined",
+        "  - TASK-018: Task 'Add feature flag for \"enforced Ralph loop\"' has no acceptance criteria defined",
+        "  - TASK-019: Task 'Document rollback procedure' has no acceptance criteria defined",
+        "  - TASK-020: Task 'Add acceptance monitoring script' has no acceptance criteria defined"
+      ]
+    },
+    {
+      "id": "RTM-004",
+      "category": "traceability",
+      "priority": "MEDIUM",
+      "title": "RTM coverage incomplete",
+      "description": "Requirement coverage: 50.0%, Task coverage: 20.0%, Acceptance coverage: 0.0%",
+      "recommendation": "Improve traceability by mapping all requirements to tasks with acceptance criteria"
+    }
+  ],
+  "statistics": {
+    "total": 4,
+    "high": 2,
+    "medium": 2,
+    "low": 0
+  }
+}

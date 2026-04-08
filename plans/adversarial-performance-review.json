@@ -1,0 +1,46 @@
+{
+  "findings": [
+    {
+      "id": "PERF-101",
+      "severity": "CRITICAL",
+      "title": "Plan parsing on every iteration creates O(n) bottleneck",
+      "description": "The plan proposes parsing plan.md files on every loop iteration without caching. For a plan with 100 tasks and 50 iterations, this results in 5,000 task parsing operations. Even at 10ms per parse, this adds 50 seconds of pure overhead.",
+      "confidence": "high"
+    },
+    {
+      "id": "PERF-102",
+      "severity": "CRITICAL",
+      "title": "Config file reloading on every iteration creates I/O bottleneck",
+      "description": "The plan specifies reloading .claude/loop/config.yaml on every iteration to support mid-run config changes. For YAML parsing with file I/O, this creates significant overhead especially when config hasn't changed.",
+      "confidence": "high"
+    },
+    {
+      "id": "PERF-103",
+      "severity": "HIGH",
+      "title": "Decision logging creates unbounded file growth",
+      "description": "The plan proposes logging every iteration event to decision.log without rotation or sampling. For long-running loops (1000+ iterations), this creates multi-gigabyte log files and slows writes.",
+      "confidence": "high"
+    },
+    {
+      "id": "PERF-104",
+      "severity": "HIGH",
+      "title": "Metrics merge creates read-modify-write bottleneck",
+      "description": "The plan proposes merging metrics into loop_metrics.json on every iteration. This requires reading the entire file, updating in memory, and writing back - an O(n) operation that scales with metrics history.",
+      "confidence": "high"
+    },
+    {
+      "id": "PERF-105",
+      "severity": "MEDIUM",
+      "title": "No performance baseline or monitoring for observability overhead",
+      "description": "The plan adds extensive observability (decision logs, metrics, verification) but lacks performance monitoring to ensure overhead stays acceptable. Observability itself could degrade loop performance by >20%.",
+      "confidence": "medium"
+    },
+    {
+      "id": "PERF-106",
+      "severity": "MEDIUM",
+      "title": "Concurrent multi-terminal operations create file system contention",
+      "description": "The plan supports 5+ terminals running concurrently with separate state directories. However, shared resources (config file, plan file if not cloned) create contention points where terminals serialize on file I/O.",
+      "confidence": "medium"
+    }
+  ]
+}

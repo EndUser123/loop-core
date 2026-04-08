@@ -1,0 +1,65 @@
+{
+  "package": "loop-core",
+  "skill": "/sqa",
+  "status": "FAIL",
+  "timestamp": "2026-03-29T00:00:00Z",
+  "summary": "loop-core SQA: import path mismatch blocks test collection; 4 ruff F-errors, 2 mypy errors",
+  "details": {
+    "layers_completed": [
+      "L1_SYNTACTIC",
+      "L2_SEMANTIC_PARTIAL"
+    ],
+    "health_score": 65,
+    "findings": [
+      {
+        "finding_id": "L1-001",
+        "severity": "HIGH",
+        "layer": "L1",
+        "title": "Import shadowing in prd_verifier",
+        "location": "skills/prd_verifier/verifier.py:158,347,384",
+        "evidence_tier": 2,
+        "category": "naming_shadow"
+      },
+      {
+        "finding_id": "L1-002",
+        "severity": "LOW",
+        "layer": "L1",
+        "title": "Unused local variable state_path",
+        "location": "tests/test_terminal_detection.py:191",
+        "evidence_tier": 2,
+        "category": "unused_variable"
+      },
+      {
+        "finding_id": "L1-003",
+        "severity": "MEDIUM",
+        "layer": "L1",
+        "title": "Missing type annotations",
+        "location": "scripts/loop_policy.py:470,692",
+        "evidence_tier": 2,
+        "category": "type_safety"
+      },
+      {
+        "finding_id": "L2-001",
+        "severity": "CRITICAL",
+        "layer": "L2",
+        "title": "Module import path mismatch",
+        "description": "Tests import from core.X but code is in scripts.X",
+        "location": "tests/test_integration.py:7",
+        "evidence_tier": 2,
+        "category": "import_error"
+      }
+    ],
+    "tests_collected": 64,
+    "tests_passed": 64,
+    "tests_failed": 0,
+    "tests_error": 3,
+    "ruff_errors": 4,
+    "mypy_errors": 2,
+    "import_errors": 3
+  },
+  "themes": [
+    "import_path_mismatch",
+    "type_safety",
+    "naming_shadow"
+  ]
+}

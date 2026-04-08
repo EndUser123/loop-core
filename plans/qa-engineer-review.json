@@ -1,0 +1,18 @@
+{
+  "findings": [
+    {
+      "id": "QA-001",
+      "severity": "HIGH",
+      "title": "Missing acceptance criteria validation for all tasks",
+      "description": "The basic validation found that 20 tasks have no acceptance criteria defined. Without clear acceptance criteria, it's impossible to verify when tasks are complete or validate quality gates.",
+      "confidence": "high"
+    },
+    {
+      "id": "QA-002",
+      "severity": "MEDIUM",
+      "title": "RTM coverage incomplete - orphan requirements and tasks",
+      "description": "Requirements Traceability Matrix shows 50% requirement coverage and 20% task coverage. 1 requirement has no tasks mapped to it, and 16 tasks are not mapped to any requirement.",
+      "confidence": "high"
+    }
+  ]
+}
